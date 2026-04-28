@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lando-next",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "autoPort": true
+    },
+    {
+      "name": "lando-orig",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["sirv-cli", "/Users/titus/Documents/one-8", "--port", "5173", "--single", "--dev", "--no-clear"],
+      "port": 5173,
+      "autoPort": true
+    }
+  ]
+}
